@@ -24,6 +24,6 @@ Paystack calls happen only from `/api/paystack/initialize` and `/api/paystack/ve
 
 ## Package prices
 
-Quick Start KSh 100; Starter Website KSh 10,000; Business Website KSh 30,000; Commerce Website KSh 75,000; AI Chatbot KSh 80,000; Business Automation KSh 100,000; Growth Suite KSh 200,000; Custom Build KSh 500,000.
+Quick Start KSh 300; Starter Website KSh 10,000; Business Website KSh 30,000; Commerce Website KSh 75,000; AI Chatbot KSh 80,000; Business Automation KSh 100,000; Growth Suite KSh 200,000; Custom Build KSh 500,000.
 
-The KSh 100 Quick Start is positioned as a paid discovery booking. Package wording, scope, timelines, taxes, and contact details should be reviewed/confirmed by Aura Tech before live launch. This site does not yet save orders in a database or send automated order emails; add those integrations if needed for operations.
+The KSh 300 Quick Start is positioned as a paid discovery booking. Package wording, scope, timelines, taxes, and contact details should be reviewed/confirmed by Aura Tech before live launch. This site does not yet save orders in a database or send automated order emails; add those integrations if needed for operations.

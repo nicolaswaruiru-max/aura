@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 const PRODUCTS: Record<string, { name: string; amount: number }> = {
-  discovery: { name: 'Quick Start', amount: 100 },
+  discovery: { name: 'Quick Start', amount: 300 },
   'launch-site': { name: 'Starter Website', amount: 10000 },
   'business-site': { name: 'Business Website', amount: 30000 },
   'commerce-site': { name: 'Commerce Website', amount: 75000 },
